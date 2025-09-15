@@ -1,0 +1,219 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    color: #333;
+}
+
+.top-menu {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 320px;
+    background: #f9f9f9;
+}
+
+.top-menu-left, .top-menu-right {
+    display: flex;
+    gap: 40px;
+}
+
+.top-menu a {
+    color: #333;
+    text-decoration: none;
+}
+
+.top-menu-icon {
+    margin-right: 5px;
+}
+
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 320px;
+    background: white;
+}
+
+.logo {
+    display: inline-block;
+}
+
+.main-menu {
+    display: flex;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    gap: 30px;
+}
+
+.main-menu li:last-child a {
+    color: #ff4444;
+}
+
+.main-menu a {
+    color: #007bff;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+.auth-form {
+    max-width: 600px;
+    width: 100%;
+    margin: 50px auto;
+    padding: 40px;
+    background: #f9f9f9;
+    border: 2px solid #007bff;
+    border-radius: 5px;
+    position: relative;
+}
+
+.auth-title {
+    text-align: center;
+    margin-bottom: 40px;
+    font-size: 24px;
+    color: #333;
+}
+
+.form-group {
+    margin-bottom: 25px;
+    position: relative;
+    padding: 0;
+}
+
+.form-input {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 3px;
+    padding-right: 95px;
+}
+
+.show-password-btn {
+    position: absolute;
+    top: 50%;
+    right: 12px;
+    transform: translateY(-50%);
+    background: transparent;
+    border: none;
+    color: #007bff;
+    cursor: pointer;
+    font-weight: 500;
+    padding: 8px;
+}
+
+.login-btn {
+    display: block;
+    padding: 12px 20px;
+    background: #ff4444;
+    color: white;
+    border: none;
+    border-radius: 3px;
+    cursor: pointer;
+    width: 33%;
+    margin-left: auto;
+    margin-right: 0;
+    margin-top: 20px;
+}
+
+.login-btn:hover {
+    background: #cc3333;
+}
+
+.page-title {
+    margin-top: 30px;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.content {
+    padding: 0 80px;
+    margin: 0 auto;
+}
+
+.orders-table table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    border: 1px solid #eee;
+}
+
+.orders-table th,
+.orders-table td {
+    padding: 15px;
+    border: 1px solid #eee;
+    text-align: left;
+}
+
+.orders-table th {
+    background: #f9f9f9;
+    font-weight: bold;
+    color: #555;
+}
+
+.orders-table td {
+    vertical-align: middle;
+}
+
+.actions-cell {
+    text-align: right;
+}
+
+.pagination {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 20px;
+    padding: 15px 0;
+    border-top: 1px solid #eee;
+}
+
+.pagination-controls {
+    display: flex;
+    gap: 5px;
+}
+
+.pagination-btn {
+    width: 30px;
+    height: 30px;
+    border: 1px solid #ddd;
+    border-radius: 3px;
+    background: white;
+    color: #333;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
+
+.pagination-btn.disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.pagination-btn.active {
+    background: #007bff;
+    color: white;
+}
+
+.pagination-info {
+    color: #666;
+}
+
+.plesk-btn {
+    background: #007bff;
+    color: white;
+    padding: 8px 15px;
+    border-radius: 3px;
+    text-decoration: none;
+    font-size: 14px;
+    display: inline-block;
+    transition: background 0.3s ease;
+}
+
+.plesk-btn:hover {
+    background: #0056b3;
+}

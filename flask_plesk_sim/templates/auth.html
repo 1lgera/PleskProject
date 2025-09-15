@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Авторизация</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="top-menu">
+        <div class="top-menu-left">
+            <a href="#">О компании</a>
+            <a href="#">Помощь</a>
+            <a href="#">Партнерам</a>
+        </div>
+        <div class="top-menu-right">
+            <a href="#"><span class="top-menu-icon">→</span>Войти</a>
+            <a href="#"><span class="top-menu-icon">📞</span>Контакты</a>
+            <a href="#"><span class="top-menu-icon">🇧🇾</span>BYN</a>
+        </div>
+    </div>
+
+    <div class="header-container">
+        <div class="logo">
+            <img src="data:image/png;base64,{{ logo_data }}" alt="HB.BY" width="150">
+        </div>
+        <ul class="main-menu">
+            <li><a href="#">Домены</a></li>
+            <li><a href="#">Хостинг</a></li>
+            <li><a href="#">VPS</a></li>
+            <li><a href="#">Почта</a></li>
+            <li><a href="#">SSL</a></li>
+            <li><a href="#">Конструктор сайтов</a></li>
+            <li><a href="#">Акции</a></li>
+        </ul>
+    </div>
+
+    <div class="auth-form">
+        <h2 class="auth-title">Вход для клиентов</h2>
+        {% with messages = get_flashed_messages(category_filter=['error']) %}
+          {% if messages %}
+            <div style="color:red; text-align:center; margin-bottom:20px;">
+              {{ messages[0] }}
+            </div>
+          {% endif %}
+        {% endwith %}
+        <form method="post">
+            <div class="form-group">
+                <input name="email" type="email" class="form-input" placeholder="Электронная почта" required>
+            </div>
+            <div class="form-group">
+                <input id="password" name="password" type="password" class="form-input" placeholder="Пароль" required>
+                <button type="button" class="show-password-btn" onclick="togglePasswordVisibility()">Показать</button>
+            </div>
+            <button class="login-btn" type="submit">Войти</button>
+        </form>
+    </div>
+
+    <script>
+        function togglePasswordVisibility() {
+            var passwordInput = document.getElementById('password');
+            var toggleButton = document.querySelector('.show-password-btn');
+
+            if (passwordInput.type === 'password') {
+                passwordInput.type = 'text';
+                toggleButton.textContent = 'Скрыть';
+            } else {
+                passwordInput.type = 'password';
+                toggleButton.textContent = 'Показать';
+            }
+        }
+    </script>
+    </body>
+</html>

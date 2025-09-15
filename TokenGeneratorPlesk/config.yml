@@ -1,0 +1,6 @@
+plesk:
+  host: "192.168.101.248"
+  port: 8443
+  login: "admin"
+  password: "ilgera1313"
+  user_ip: "192.168.101.54"

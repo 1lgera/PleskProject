@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Личный кабинет</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="top-menu">
+        <div class="top-menu-left">
+            <a href="#">О компании</a>
+            <a href="#">Помощь</a>
+            <a href="#">Партнерам</a>
+        </div>
+        <div class="top-menu-right">
+            <a href="{{ url_for('logout') }}"><span class="top-menu-icon">←</span>Выйти</a>
+            <a href="#"><span class="top-menu-icon">📞</span>Контакты</a>
+            <a href="#"><span class="top-menu-icon">🇧🇾</span>BYN</a>
+        </div>
+    </div>
+
+    <div class="header-container">
+        <div class="logo">
+            <img src="data:image/png;base64,{{ logo_data }}" alt="HB.BY" width="150">
+        </div>
+        <ul class="main-menu">
+            <li><a href="#">Домены</a></li>
+            <li><a href="#">Хостинг</a></li>
+            <li><a href="#">VPS</a></li>
+            <li><a href="#">Почта</a></li>
+            <li><a href="#">SSL</a></li>
+            <li><a href="#">Конструктор сайтов</a></li>
+            <li><a href="#">Акции</a></li>
+        </ul>
+    </div>
+
+    <div class="content">
+        <h1 class="page-title">Мои заказы хостинга</h1>
+        <div class="orders-table">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Номер заказа</th><th>Тариф</th><th>Дата заказа</th>
+                        <th>Действует до</th><th>Статус</th><th></th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>СФ-15326220625</td><td>Лайт</td>
+                        <td>14.02.2024</td><td>07.04.2026</td><td>Выполнен</td>
+                        <td class="actions-cell">
+                            <a href="{{ url_for('plesk_login') }}" class="plesk-btn">Войти в Plesk</a>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+        <div class="pagination">
+            <div class="pagination-controls">
+                <button class="pagination-btn disabled">❮</button>
+                <button class="pagination-btn active">1</button>
+                <button class="pagination-btn">❯</button>
+            </div>
+            <div class="pagination-info">
+                Страница: <span class="current-page">1</span> из <span class="total-pages">1</span>
+                Строк: <span class="current-rows">1</span> из <span class="total-rows">1</span>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
